@@ -14,13 +14,13 @@
         "@testing-library/react": "^13.4.0",
         "@testing-library/user-event": "^13.5.0",
         "autoprefixer": "^10.4.14",
-        "axios": "^0.21.4",
-        "laravel-mix": "^6.0.6",
+        "axios": "^1.22.0",
+        "laravel-mix": "^0.12.1",
         "lodash": "^4.17.19",
         "postcss": "^8.4.25",
         "react": "^18.2.0",
         "react-dom": "^18.2.0",
-        "react-scripts": "5.0.1",
+        "react-scripts": "^0.0.0",
         "tailwindcss": "^3.3.2",
         "web-vitals": "^2.1.4"
     },
@@ -32,7 +32,7 @@
         "formik": "^2.4.6",
         "framer-motion": "^11.2.12",
         "hamburger-react": "^2.5.1",
-        "i18next": "^23.12.2",
+        "i18next": "^27.2.11",
         "lightbox.js-react": "^1.0.9",
         "lightgallery": "^2.7.2",
         "react-burger-menu": "^3.0.9",
@@ -53,7 +53,7 @@
         "react-toastify": "^10.0.5",
         "react-typed": "^2.0.12",
         "slick-carousel": "^1.8.1",
-        "swiper": "^11.1.4",
+        "swiper": "^14.5.0",
         "yup": "^1.2.0"
     }
 }
